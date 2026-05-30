@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 2 - Select Plan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { ubuntu: ['Ubuntu', 'sans-serif'] },
+          colors: {
+            marineBlue: 'hsl(213, 96%, 18%)',
+            purplishBlue: 'hsl(243, 100%, 62%)',
+            lightBlue: 'hsl(206, 94%, 87%)',
+            coolGray: 'hsl(231, 11%, 63%)',
+            lightGray: 'hsl(229, 24%, 87%)',
+            magnolia: 'hsl(217, 100%, 97%)',
+            alabaster: 'hsl(231, 100%, 99%)',
+          },
+          boxShadow: { card: '0 10px 24px rgba(2, 41, 90, 0.12)' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+
+<body class="m-0 min-h-screen bg-magnolia font-ubuntu text-marineBlue">
+  <main class="mx-auto min-h-screen w-full max-w-[375px] pb-24 md:max-w-[940px] md:py-16 md:pb-0">
+    <div class="md:flex md:gap-8 md:rounded-2xl md:bg-white md:p-4 md:shadow-card">
+      <header class="relative h-[172px] overflow-hidden md:h-[568px] md:w-[274px] md:shrink-0 md:rounded-xl">
+        <picture class="block h-full w-full">
+          <source media="(min-width: 768px)" srcset="./assets/images/bg-sidebar-desktop.svg" /><img
+            src="./assets/images/bg-sidebar-mobile.svg" alt="" class="h-full w-full object-cover" />
+        </picture>
+        <div
+          class="absolute left-1/2 top-8 flex -translate-x-1/2 gap-4 md:left-8 md:top-10 md:translate-x-0 md:flex-col md:gap-8">
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">1</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 1</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Your Info</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-lightBlue bg-lightBlue text-sm font-bold text-marineBlue">2</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 2</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Select Plan</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">3</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 3</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Add-Ons</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">4</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 4</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Summary</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section
+        class="relative z-10 mx-4 -mt-[68px] flex flex-col rounded-[10px] bg-white p-6 shadow-card md:mx-0 md:mt-0 md:min-h-[568px] md:flex-1 md:rounded-none md:bg-transparent md:p-10 md:shadow-none">
+        <h1 class="text-[32px] font-bold leading-none">Select your plan</h1>
+        <p class="mt-4 text-base leading-7 text-coolGray">You have the option of monthly or yearly billing.</p>
+
+        <div id="plan-list" class="mt-6 space-y-3 md:mt-10 md:grid md:grid-cols-3 md:gap-4 md:space-y-0">
+          <button type="button" data-plan="arcade"
+            class="plan-card flex w-full items-center gap-4 rounded-lg border border-purplishBlue bg-alabaster p-4 text-left md:flex-col md:items-start md:justify-between md:gap-8 md:min-h-[182px]">
+            <img src="./assets/icons/icon-arcade.svg" alt="" class="h-10 w-10" />
+            <div>
+              <p class="font-bold">Arcade</p>
+              <p data-price="arcade" class="text-coolGray">$9/mo</p>
+              <p data-bonus class="invisible text-sm">2 months free</p>
+            </div>
+          </button>
+
+          <button type="button" data-plan="advanced"
+            class="plan-card flex w-full items-center gap-4 rounded-lg border border-lightGray p-4 text-left md:flex-col md:items-start md:justify-between md:gap-8 md:min-h-[182px]">
+            <img src="./assets/icons/icon-advanced.svg" alt="" class="h-10 w-10" />
+            <div>
+              <p class="font-bold">Advanced</p>
+              <p data-price="advanced" class="text-coolGray">$12/mo</p>
+              <p data-bonus class="invisible text-sm">2 months free</p>
+            </div>
+          </button>
+
+          <button type="button" data-plan="pro"
+            class="plan-card flex w-full items-center gap-4 rounded-lg border border-lightGray p-4 text-left md:flex-col md:items-start md:justify-between md:gap-8 md:min-h-[182px]">
+            <img src="./assets/icons/icon-pro.svg" alt="" class="h-10 w-10" />
+            <div>
+              <p class="font-bold">Pro</p>
+              <p data-price="pro" class="text-coolGray">$15/mo</p>
+              <p data-bonus class="invisible text-sm">2 months free</p>
+            </div>
+          </button>
+        </div>
+
+        <div class="mt-6 flex items-center justify-center gap-5 rounded-lg bg-alabaster px-4 py-3 md:mt-8">
+          <button id="billing-monthly" type="button" class="text-sm font-bold text-marineBlue">Monthly</button>
+          <button id="billing-toggle" type="button"
+            class="inline-flex h-5 w-10 items-center rounded-full bg-marineBlue p-1">
+            <span id="billing-thumb" class="h-3 w-3 rounded-full bg-white transition-transform"></span>
+          </button>
+          <button id="billing-yearly" type="button" class="text-sm font-medium text-coolGray">Yearly</button>
+        </div>
+
+        <div class="hidden md:flex md:mt-auto md:items-center md:justify-between">
+          <a href="./index.html" class="text-base font-medium text-coolGray">Go Back</a>
+          <a id="next-step-link-desktop" href="./step-3-monthly.html"
+            class="rounded bg-marineBlue px-6 py-3 text-base font-medium text-white">Next Step</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="fixed inset-x-0 bottom-0 z-50 bg-white p-4 md:hidden">
+    <div class="mx-auto flex w-full max-w-[375px] items-center justify-between">
+      <a href="./index.html" class="text-base font-medium text-coolGray">Go Back</a>
+      <a id="next-step-link" href="./step-3-monthly.html"
+        class="rounded bg-marineBlue px-5 py-3 text-base font-medium text-white">Next Step</a>
+    </div>
+  </footer>
+
+  <script>
+    const prices = {
+      arcade: { monthly: '$9/mo', yearly: '$90/yr' },
+      advanced: { monthly: '$12/mo', yearly: '$120/yr' },
+      pro: { monthly: '$15/mo', yearly: '$150/yr' },
+    };
+
+    let billing = 'monthly';
+    let selectedPlan = 'arcade';
+
+    const priceNodes = Array.from(document.querySelectorAll('[data-price]'));
+    const bonusNodes = Array.from(document.querySelectorAll('[data-bonus]'));
+    const planCards = Array.from(document.querySelectorAll('.plan-card'));
+    const monthlyBtn = document.getElementById('billing-monthly');
+    const yearlyBtn = document.getElementById('billing-yearly');
+    const toggleBtn = document.getElementById('billing-toggle');
+    const thumb = document.getElementById('billing-thumb');
+    const nextLinkMobile = document.getElementById('next-step-link');
+    const nextLinkDesktop = document.getElementById('next-step-link-desktop');
+
+    const updateThumb = (isYearly) => {
+      const travel = toggleBtn.clientWidth - thumb.clientWidth - 8;
+      thumb.style.transform = isYearly ? `translateX(${Math.max(travel, 0)}px)` : 'translateX(0)';
+    };
+
+    const render = () => {
+      const isYearly = billing === 'yearly';
+
+      priceNodes.forEach((node) => {
+        node.textContent = prices[node.dataset.price][billing];
+      });
+
+      bonusNodes.forEach((node) => node.classList.toggle('invisible', !isYearly));
+      monthlyBtn.className = isYearly ? 'text-sm font-medium text-coolGray' : 'text-sm font-bold text-marineBlue';
+      yearlyBtn.className = isYearly ? 'text-sm font-bold text-marineBlue' : 'text-sm font-medium text-coolGray';
+      updateThumb(isYearly);
+
+      planCards.forEach((card) => {
+        const active = card.dataset.plan === selectedPlan;
+        card.classList.toggle('border-purplishBlue', active);
+        card.classList.toggle('bg-alabaster', active);
+        card.classList.toggle('border-lightGray', !active);
+      });
+    };
+
+    planCards.forEach((card) => {
+      card.addEventListener('click', () => {
+        selectedPlan = card.dataset.plan;
+        render();
+      });
+    });
+
+    monthlyBtn.addEventListener('click', () => {
+      billing = 'monthly';
+      render();
+    });
+
+    yearlyBtn.addEventListener('click', () => {
+      billing = 'yearly';
+      render();
+    });
+
+    toggleBtn.addEventListener('click', () => {
+      billing = billing === 'monthly' ? 'yearly' : 'monthly';
+      render();
+    });
+
+    const handleNext = (event) => {
+      event.preventDefault();
+      window.location.href = './step-3-monthly.html';
+    };
+
+    nextLinkMobile.addEventListener('click', handleNext);
+    if (nextLinkDesktop) nextLinkDesktop.addEventListener('click', handleNext);
+    window.addEventListener('resize', () => updateThumb(billing === 'yearly'));
+
+    render();
+  </script>
+</body>
+
+</html>

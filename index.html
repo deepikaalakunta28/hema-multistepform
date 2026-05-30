@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 1 - Personal Info</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { ubuntu: ['Ubuntu', 'sans-serif'] },
+          colors: {
+            marineBlue: 'hsl(213, 96%, 18%)',
+            purplishBlue: 'hsl(243, 100%, 62%)',
+            lightBlue: 'hsl(206, 94%, 87%)',
+            coolGray: 'hsl(231, 11%, 63%)',
+            lightGray: 'hsl(229, 24%, 87%)',
+            magnolia: 'hsl(217, 100%, 97%)',
+            alabaster: 'hsl(231, 100%, 99%)'
+          },
+          boxShadow: { card: '0 10px 24px rgba(2, 41, 90, 0.12)' }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body class="m-0 min-h-screen bg-magnolia font-ubuntu text-marineBlue">
+  <main class="mx-auto min-h-screen w-full max-w-[375px] pb-24 md:max-w-[940px] md:py-16 md:pb-0">
+    <div class="md:flex md:gap-8 md:rounded-2xl md:bg-white md:p-4 md:shadow-card">
+      <header class="relative h-[172px] overflow-hidden md:h-[568px] md:w-[274px] md:shrink-0 md:rounded-xl">
+        <picture class="block h-full w-full"><source media="(min-width: 768px)" srcset="./assets/images/bg-sidebar-desktop.svg" /><img src="./assets/images/bg-sidebar-mobile.svg" alt="" class="h-full w-full object-cover" /></picture>
+        <div class="absolute left-1/2 top-8 flex -translate-x-1/2 gap-4 md:left-8 md:top-10 md:translate-x-0 md:flex-col md:gap-8">
+          <div class="flex items-center md:gap-4">
+            <span class="grid h-[34px] w-[34px] place-items-center rounded-full border border-lightBlue bg-lightBlue text-sm font-bold text-marineBlue">1</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 1</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Your Info</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4">
+            <span class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">2</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 2</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Select Plan</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4">
+            <span class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">3</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 3</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Add-Ons</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4">
+            <span class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">4</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 4</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Summary</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="relative z-10 mx-4 -mt-[68px] flex flex-col rounded-[10px] bg-white p-6 shadow-card md:mx-0 md:mt-0 md:min-h-[568px] md:flex-1 md:rounded-none md:bg-transparent md:p-10 md:shadow-none">
+        <h1 class="text-[32px] font-bold leading-none">Personal info</h1>
+        <p class="mt-4 text-base leading-7 text-coolGray">Please provide your name, email address, and phone number.</p>
+
+        <div class="mt-6 space-y-4 md:mt-10 md:space-y-6">
+          <div>
+            <label class="mb-2 block text-sm font-medium">Name</label>
+            <input type="text" placeholder="e.g. Stephen King" class="h-12 w-full rounded border border-lightGray px-4 text-base outline-none" />
+          </div>
+          <div>
+            <label class="mb-2 block text-sm font-medium">Email Address</label>
+            <input type="email" placeholder="e.g. stephenking@lorem.com" class="h-12 w-full rounded border border-lightGray px-4 text-base outline-none" />
+          </div>
+          <div>
+            <label class="mb-2 block text-sm font-medium">Phone Number</label>
+            <input type="tel" placeholder="e.g. +1 234 567 890" class="h-12 w-full rounded border border-lightGray px-4 text-base outline-none" />
+          </div>
+        </div>
+
+        <div class="hidden md:flex md:mt-auto md:justify-end">
+          <a href="./step-2.html" class="rounded bg-marineBlue px-6 py-3 text-base font-medium text-white">Next Step</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="fixed inset-x-0 bottom-0 z-50 bg-white p-4 md:hidden">
+    <div class="mx-auto flex w-full max-w-[375px] justify-end">
+      <a href="./step-2.html" class="rounded bg-marineBlue px-5 py-3 text-base font-medium text-white">Next Step</a>
+    </div>
+  </footer>
+
+  <nav class="hidden">
+    <a href="./index.html">Step 1</a>
+    <a href="./step-2.html">Step 2</a>
+    <a href="./step-3-monthly.html">Step 3 Monthly</a>
+    <a href="./step-3-yearly.html">Step 3 Yearly</a>
+    <!-- <a href="./step-4-monthly.html">Step 4 Monthly</a> -->
+    <a href="./thank-you.html">Thank You</a>
+  </nav>
+</body>
+</html>

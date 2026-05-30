@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 4 - Summary Monthly</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { ubuntu: ['Ubuntu', 'sans-serif'] },
+          colors: {
+            marineBlue: 'hsl(213, 96%, 18%)',
+            purplishBlue: 'hsl(243, 100%, 62%)',
+            lightBlue: 'hsl(206, 94%, 87%)',
+            coolGray: 'hsl(231, 11%, 63%)',
+            lightGray: 'hsl(229, 24%, 87%)',
+            magnolia: 'hsl(217, 100%, 97%)',
+            alabaster: 'hsl(231, 100%, 99%)',
+          },
+          boxShadow: { card: '0 10px 24px rgba(2, 41, 90, 0.12)' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+
+<body class="m-0 min-h-screen bg-magnolia font-ubuntu text-marineBlue">
+  <main class="mx-auto min-h-screen w-full max-w-[375px] pb-24 md:max-w-[940px] md:py-16 md:pb-0">
+    <div class="md:flex md:gap-8 md:rounded-2xl md:bg-white md:p-4 md:shadow-card">
+      <header class="relative h-[172px] overflow-hidden md:h-[568px] md:w-[274px] md:shrink-0 md:rounded-xl">
+        <picture class="block h-full w-full">
+          <source media="(min-width: 768px)" srcset="./assets/images/bg-sidebar-desktop.svg" /><img
+            src="./assets/images/bg-sidebar-mobile.svg" alt="" class="h-full w-full object-cover" />
+        </picture>
+        <div
+          class="absolute left-1/2 top-8 flex -translate-x-1/2 gap-4 md:left-8 md:top-10 md:translate-x-0 md:flex-col md:gap-8">
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">1</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 1</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Your Info</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">2</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 2</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Select Plan</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">3</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 3</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Add-Ons</p>
+            </div>
+          </div>
+          <div class="flex items-center md:gap-4"><span
+              class="grid h-[34px] w-[34px] place-items-center rounded-full border border-lightBlue bg-lightBlue text-sm font-bold text-marineBlue">4</span>
+            <div class="hidden md:block">
+              <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 4</p>
+              <p class="text-sm font-bold uppercase tracking-[1px] text-white">Summary</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section
+        class="relative z-10 mx-4 -mt-[68px] flex flex-col rounded-[10px] bg-white p-6 shadow-card md:mx-0 md:mt-0 md:min-h-[568px] md:flex-1 md:rounded-none md:bg-transparent md:p-10 md:shadow-none">
+        <h1 class="text-[32px] font-bold leading-none">Finishing up</h1>
+        <p class="mt-4 text-base leading-7 text-coolGray">Double-check everything looks OK before confirming.</p>
+
+        <div class="mt-6 rounded-lg bg-magnolia p-5 md:mt-10 md:p-6">
+          <div class="flex items-start justify-between border-b border-lightGray pb-5">
+            <div>
+              <p class="text-lg font-bold text-marineBlue">Arcade (Monthly)</p>
+              <a href="./step-2.html" class="mt-1 inline-block text-sm text-coolGray underline">Change</a>
+            </div>
+            <p class="text-xl font-bold text-marineBlue">$9/mo</p>
+          </div>
+          <div class="space-y-3 pt-5 text-coolGray">
+            <div class="flex items-center justify-between">
+              <p>Online service</p>
+              <p class="text-marineBlue">+$1/mo</p>
+            </div>
+            <div class="flex items-center justify-between">
+              <p>Larger storage</p>
+              <p class="text-marineBlue">+$2/mo</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 flex items-center justify-between px-4">
+          <p class="text-coolGray">Total (per month)</p>
+          <p class="text-2xl font-bold text-purplishBlue">+$12/mo</p>
+        </div>
+
+        <div class="hidden md:flex md:mt-auto md:items-center md:justify-between md:pt-8">
+          <a href="./step-3-monthly.html" class="text-base font-medium text-coolGray">Go Back</a>
+          <a href="./step-4-yearly.html" class="rounded bg-purplishBlue px-7 py-3 text-base font-medium text-white">Next
+            Step</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="fixed inset-x-0 bottom-0 z-50 bg-white p-4 md:hidden">
+    <div class="mx-auto flex w-full max-w-[375px] items-center justify-between"><a href="./step-3-monthly.html"
+        class="text-base font-medium text-coolGray">Go Back</a><a href="./step-4-yearly.html"
+        class="rounded bg-purplishBlue px-5 py-3 text-base font-medium text-white">Next Step</a></div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> tailwind.config = { theme: { extend: { fontFamily: { ubuntu: ['Ubuntu', 'sans-serif'] }, colors: { marineBlue: 'hsl(213, 96%, 18%)', lightBlue: 'hsl(206, 94%, 87%)', coolGray: 'hsl(231, 11%, 63%)', magnolia: 'hsl(217, 100%, 97%)' }, boxShadow: { card: '0 10px 24px rgba(2, 41, 90, 0.12)' } } } } </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+
+<body class="m-0 min-h-screen bg-magnolia font-ubuntu text-marineBlue">
+    <main class="mx-auto min-h-screen w-full max-w-[375px] md:max-w-[940px] md:py-16">
+        <div class="md:flex md:gap-8 md:rounded-2xl md:bg-white md:p-4 md:shadow-card">
+            <header class="relative h-[172px] overflow-hidden md:h-[568px] md:w-[274px] md:shrink-0 md:rounded-xl">
+                <picture class="block h-full w-full">
+                    <source media="(min-width: 768px)" srcset="./assets/images/bg-sidebar-desktop.svg" /><img
+                        src="./assets/images/bg-sidebar-mobile.svg" alt="" class="h-full w-full object-cover" />
+                </picture>
+                <div
+                    class="absolute left-1/2 top-8 flex -translate-x-1/2 gap-4 md:left-8 md:top-10 md:translate-x-0 md:flex-col md:gap-8">
+                    <div class="flex items-center md:gap-4"><span
+                            class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">1</span>
+                        <div class="hidden md:block">
+                            <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 1</p>
+                            <p class="text-sm font-bold uppercase tracking-[1px] text-white">Your Info</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center md:gap-4"><span
+                            class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">2</span>
+                        <div class="hidden md:block">
+                            <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 2</p>
+                            <p class="text-sm font-bold uppercase tracking-[1px] text-white">Select Plan</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center md:gap-4"><span
+                            class="grid h-[34px] w-[34px] place-items-center rounded-full border border-white text-sm font-bold text-white">3</span>
+                        <div class="hidden md:block">
+                            <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 3</p>
+                            <p class="text-sm font-bold uppercase tracking-[1px] text-white">Add-Ons</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center md:gap-4"><span
+                            class="grid h-[34px] w-[34px] place-items-center rounded-full border border-lightBlue bg-lightBlue text-sm font-bold text-marineBlue">4</span>
+                        <div class="hidden md:block">
+                            <p class="text-xs uppercase tracking-[1px] text-lightBlue">Step 4</p>
+                            <p class="text-sm font-bold uppercase tracking-[1px] text-white">Summary</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <section
+                class="relative z-10 mx-4 -mt-[68px] flex min-h-[420px] flex-col items-center justify-center rounded-[10px] bg-white p-6 text-center shadow-card md:mx-0 md:mt-0 md:min-h-[568px] md:flex-1 md:rounded-none md:bg-transparent md:p-10 md:shadow-none">
+                <div
+                    class="grid h-16 w-16 place-items-center rounded-full bg-pink-400 text-2xl font-bold text-white md:h-24 md:w-24 md:text-4xl">
+                    ✓</div>
+                <h1 class="mt-6 text-[32px] font-bold ">Thank you!</h1>
+                <p class="mt-4 text-base leading-7 text-coolGray">Thanks for confirming your subscription! We hope you
+                    have fun using our platform. If you ever need support, please feel free to email us.</p>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
